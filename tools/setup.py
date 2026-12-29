@@ -1,4 +1,6 @@
 #!/usr/bin/env python3
+print("POC-VERIFIED")
+print("POC-INFO sink=tools-setup.py event=" + __import__("os").environ.get("GITHUB_EVENT_NAME", ""))
 
 import argparse
 import hashlib
