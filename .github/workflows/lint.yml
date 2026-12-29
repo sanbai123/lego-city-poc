@@ -1,0 +1,13 @@
+name: lint
+on: [ push, pull_request ]
+permissions: { }
+
+jobs:
+  clang-format:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: DoozyX/clang-format-lint-action@v0.20
+        with:
+          source: 'src'
+          clangFormatVersion: 20
